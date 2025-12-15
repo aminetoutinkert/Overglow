@@ -1,0 +1,12 @@
+import { z } from 'zod';
+
+export const contactFormSchema = z.object({
+  name: z.string().min(2, { message: 'Name must be at least 2 characters.' }),
+  email: z.string().email({ message: 'Invalid email address.' }),
+  phone: z.string().regex(/^\+212\d{9}$/, { 
+    message: 'Invalid Moroccan phone number. Format: +212XXXXXXXXX' 
+  }),
+  message: z.string().min(10, { message: 'Message must be at least 10 characters.' }),
+});
+
+export type ContactFormData = z.infer<typeof contactFormSchema>;

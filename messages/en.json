@@ -1,0 +1,641 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "portfolio": "Portfolio",
+    "estimator": "Estimator",
+    "blog": "Blog",
+    "faq": "FAQ",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "We Build Digital Solutions",
+    "titleAccent": "That Scale",
+    "subtitle": "From custom web development to strategic marketing. We help Moroccan businesses transform their digital presence.",
+    "cta": "Get Started",
+    "ctaSecondary": "Our Services",
+    "location": "Agadir, Morocco",
+    "stats": {
+      "projects": "Projects",
+      "clients": "Clients",
+      "years": "Years",
+      "satisfaction": "Satisfaction"
+    }
+  },
+  "services": {
+    "title": "Our",
+    "titleAccent": "Services",
+    "subtitle": "We provide end-to-end digital solutions tailored to Moroccan businesses, from initial strategy to ongoing optimization.",
+    "items": {
+      "webDev": {
+        "title": "Web Development",
+        "description": "Custom web applications built with React, Next.js, and modern frameworks for optimal performance and scalability."
+      },
+      "marketing": {
+        "title": "Digital Marketing",
+        "description": "Comprehensive SEO, social media management, and targeted advertising campaigns to grow your online presence."
+      },
+      "projectManagement": {
+        "title": "Project Management",
+        "description": "Agile workflow management with transparent communication and regular progress updates to ensure project success."
+      },
+      "mobile": {
+        "title": "Mobile Solutions",
+        "description": "Responsive mobile-first websites and progressive web apps that work seamlessly across all devices."
+      },
+      "performance": {
+        "title": "Performance Optimization",
+        "description": "Speed optimization, accessibility improvements, and technical SEO to enhance user experience and search rankings."
+      },
+      "ecommerce": {
+        "title": "E-commerce Solutions",
+        "description": "Custom online stores with payment integration, inventory management, and conversion rate optimization."
+      }
+    }
+  },
+  "contact": {
+    "title": "Get in",
+    "titleAccent": "Touch",
+    "subtitle": "Ready to transform your digital presence? Contact us today for a free consultation and let's discuss how we can help your business grow.",
+    "formTitle": "Send us a message",
+    "form": {
+      "name": "Name",
+      "namePlaceholder": "Your name",
+      "email": "Email",
+      "emailPlaceholder": "your@email.com",
+      "phone": "Phone (Moroccan Number)",
+      "phonePlaceholder": "+212XXXXXXXXX",
+      "phoneHelp": "Format: +212 followed by 9 digits (e.g., +212612345678)",
+      "message": "Message",
+      "messagePlaceholder": "Tell us about your project...",
+      "submit": "Send Message",
+      "sending": "Sending message...",
+      "successTitle": "Message sent successfully!",
+      "successDescription": "We will contact you within 24 hours.",
+      "errorTitle": "Failed to send message",
+      "errorDescription": "Please try again later or contact us directly."
+    },
+    "info": {
+      "office": "Our Office",
+      "officeLocation": "Agadir, Morocco",
+      "phone": "Phone",
+      "phoneNumber": "+212 6XX XXX XXX",
+      "email": "Email",
+      "emailAddress": "hello@agadir-agency.com"
+    }
+  },
+  "footer": {
+    "tagline": "Professional web development, digital marketing, and project management services in Agadir, Morocco.",
+    "quickLinks": "Quick Links",
+    "contactInfo": "Contact Information",
+    "followUs": "Follow Us",
+    "rights": "All rights reserved.",
+    "location": "Agadir, Morocco",
+    "phone": "+212 6XX XXX XXX",
+    "email": "hello@agadir-agency.com",
+    "links": {
+      "home": "Home",
+      "services": "Services",
+      "portfolio": "Portfolio",
+      "contact": "Contact"
+    }
+  },
+  "portfolio": {
+    "badge": "Our Work",
+    "title": "Projects That",
+    "titleAccent": "Matter",
+    "subtitle": "Real-world solutions that delivered measurable results for Agadir businesses",
+    "keyResults": "Key Results:",
+    "categories": {
+      "all": "All Projects",
+      "webDev": "Web Development",
+      "ecommerce": "E-commerce",
+      "marketing": "Digital Marketing"
+    },
+    "cta": {
+      "title": "Have a project in mind?",
+      "subtitle": "We'd love to hear about your vision and help bring it to life. Let's create something extraordinary together.",
+      "button": "Start Your Project"
+    },
+    "projects": {
+      "ecommerce": {
+        "title": "E-commerce Platform",
+        "client": "Moroccan Handicrafts",
+        "description": "Full-stack e-commerce solution with payment integration",
+        "result1": "+300% sales",
+        "result2": "40% faster checkout"
+      },
+      "tourism": {
+        "title": "Tourism Website",
+        "client": "Agadir Tours & Travel",
+        "description": "Modern booking platform with real-time availability",
+        "result1": "+250% bookings",
+        "result2": "5-star reviews"
+      },
+      "restaurant": {
+        "title": "Restaurant Management",
+        "client": "Seafood Restaurant Chain",
+        "description": "Online ordering and table reservation system",
+        "result1": "+180% orders",
+        "result2": "Reduced wait times"
+      }
+    },
+    "heroTag": "Our Work",
+    "heroTitle": "Projects That Make an Impact",
+    "heroDescription": "Explore our portfolio of successful digital transformations for businesses across Morocco. Each project tells a story of innovation, collaboration, and measurable results.",
+    "ctaPrimary": "Start a Project",
+    "ctaSecondary": "View Case Studies",
+    "stat1": "Total Projects",
+    "stat2": "Average Rating",
+    "stat3": "Revenue Growth",
+    "featuredProjectsTag": "Featured",
+    "featuredProjectsTitle": "Highlight Projects",
+    "featuredProjectsDescription": "A selection of our most impactful work driving growth for Moroccan businesses.",
+    "searchPlaceholder": "Search projects, clients, or industries...",
+    "resetFilters": "Reset Filters",
+    "quickFilters": "Quick Filters",
+    "featuredOnly": "Featured Only",
+    "recentProjects": "Recent Projects",
+    "highImpact": "High Impact",
+    "filterByIndustry": "Filter by Industry",
+    "filterByLocation": "Filter by Location",
+    "filterByServices": "Filter by Services",
+    "noServicesSelected": "No services selected",
+    "advancedFilters": "Advanced Filters",
+    "minBudget": "Minimum Budget",
+    "projectDuration": "Project Duration",
+    "projectsGrid": "Grid View",
+    "projectsMap": "Map View",
+    "noResultsTitle": "No projects found",
+    "noResultsDescription": "Try adjusting your search or filters to find what you're looking for.",
+    "ctaTag": "Ready to Transform?",
+    "ctaTitle": "Let's Build Something Amazing",
+    "ctaDescription": "Join our list of successful partners and take your business to the next level.",
+    "ctaButtonPrimary": "Get Started",
+    "ctaButtonSecondary": "Contact Us",
+    "guarantee": "Satisfaction Guaranteed",
+    "viewCaseStudy": "View Case Study",
+    "featured": "Featured",
+    "statsOverview": "Overview",
+    "byIndustry": "By Industry",
+    "byLocation": "By Location",
+    "totalProjects": "Total Projects",
+    "avgRating": "Avg. Rating",
+    "totalBudget": "Total Budget",
+    "avgRevenueIncrease": "Avg. Revenue Increase",
+    "projectDistributionByIndustry": "Project Distribution by Industry",
+    "projectDistributionByLocation": "Project Distribution by Location",
+    "tourism": "Tourism",
+    "ecommerce": "E-commerce",
+    "localBusinesses": "Local Businesses",
+    "northernMorocco": "Northern Morocco",
+    "centralMorocco": "Central Morocco",
+    "southernMorocco": "Southern Morocco",
+    "coastalRegions": "Coastal Regions",
+    "keyInsights": "Key Insights",
+    "insight1": "Data-driven approach yields 3x better results",
+    "insight2": "Local market understanding is crucial",
+    "insight3": "Mobile-first design drives engagement",
+    "detailedAnalyticsComingSoon": "Detailed analytics dashboard is coming soon!",
+    "viewDetailedAnalytics": "View Analytics",
+    "notFoundTitle": "Project Not Found",
+    "notFoundDescription": "The project you are looking for does not exist.",
+    "backToPortfolio": "Back to Portfolio",
+    "projectOverview": "Project Overview",
+    "challenge": "The Challenge",
+    "solution": "The Solution",
+    "gallery": "Project Gallery",
+    "client": "Client",
+    "timeline": "Timeline",
+    "location": "Location",
+    "services": "Services",
+    "technologies": "Technologies",
+    "team": "Team",
+    "startSimilarProject": "Start a Similar Project",
+    "web-development": "Web Development",
+    "digital-marketing": "Digital Marketing",
+    "seo": "SEO",
+    "ui-ux-design": "UI/UX Design",
+    "project-management": "Project Management",
+    "data-analytics": "Data Analytics",
+    "mobile-app": "Mobile App"
+  },
+  "testimonials": {
+    "title": "Client",
+    "titleAccent": "Success Stories",
+    "subtitle": "Hear what our clients have to say about working with us",
+    "watchVideo": "Watch testimonial",
+    "videoPlaceholder": "Video testimonial would play here",
+    "videoNote": "In production, this would show actual client video testimonials",
+    "items": {
+      "client1": {
+        "name": "Ahmed Benali",
+        "company": "Agadir Seafood Export",
+        "text": "The team delivered our e-commerce platform 2 weeks ahead of schedule. Our online sales increased by 200% in the first month."
+      },
+      "client2": {
+        "name": "Fatima El Amrani",
+        "company": "Moroccan Argan Oil Co.",
+        "text": "Outstanding service! They transformed our outdated website into a modern, mobile-friendly platform that tripled our customer engagement."
+      },
+      "client3": {
+        "name": "Youssef Idrissi",
+        "company": "Agadir Tourism Board",
+        "text": "Professional, responsive, and creative. They understood our vision and delivered beyond our expectations. Highly recommended!"
+      }
+    }
+  },
+  "techStack": {
+    "title": "Our",
+    "titleAccent": "Technology Stack",
+    "subtitle": "We leverage cutting-edge technologies to build scalable, high-performance solutions",
+    "categories": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "devops": "DevOps"
+    },
+    "frontend": {
+      "nextjs": "App Router, Server Components",
+      "react": "Concurrent Mode, Actions",
+      "typescript": "Type safety and developer experience",
+      "tailwind": "Utility-first styling",
+      "framer": "Smooth animations and interactions"
+    },
+    "backend": {
+      "nodejs": "JavaScript runtime",
+      "express": "Web framework",
+      "mongodb": "NoSQL database",
+      "postgresql": "Relational database",
+      "jwt": "Authentication"
+    },
+    "devops": {
+      "vercel": "Deployment platform",
+      "github": "Version control",
+      "docker": "Containerization",
+      "aws": "Cloud services",
+      "cicd": "Automated workflows"
+    }
+  },
+  "pricing": {
+    "title": "Project",
+    "titleAccent": "Estimator",
+    "subtitle": "Get a real-time estimate for your project based on your requirements",
+    "features": {
+      "pages": {
+        "name": "Website Pages"
+      },
+      "features": {
+        "name": "Custom Features"
+      },
+      "seo": {
+        "name": "SEO Optimization"
+      },
+      "content": {
+        "name": "Content Creation"
+      }
+    },
+    "hosting": {
+      "name": "Hosting & Domain ($100/month)",
+      "description": "Reliable hosting with SSL certificate"
+    },
+    "support": {
+      "name": "Ongoing Support ($150/month)",
+      "description": "24/7 technical support and updates"
+    },
+    "perUnit": "per unit",
+    "monthly": "monthly",
+    "summary": "Price Summary",
+    "total": "Estimated Total",
+    "note": "One-time development cost + monthly recurring fees",
+    "cta": "Get Detailed Quote"
+  },
+  "analyticsCTA": {
+    "title": "Ready to Transform Your",
+    "titleAccent": "Digital Presence?",
+    "subtitle": "Join hundreds of successful Moroccan businesses that have scaled their operations with our data-driven approach. Let's build something extraordinary together.",
+    "cta": "Schedule Free Consultation",
+    "guarantee": "No hidden fees • 100% transparent pricing • 30-day satisfaction guarantee",
+    "stats": {
+      "clients": "Happy Clients",
+      "roi": "Avg. ROI Increase",
+      "success": "Project Success Rate",
+      "response": "Avg. Response Time"
+    }
+  },
+  "faq": {
+    "badge": "FAQ",
+    "title": "Frequently Asked Questions",
+    "subtitle": "Find answers to common questions about our services, workflow, and pricing",
+    "searchPlaceholder": "Search questions...",
+    "noResults": "No questions found matching your search",
+    "stillHaveQuestions": "Still have questions?",
+    "contactPrompt": "We're here to help! Contact us for personalized assistance.",
+    "contactUs": "Contact Us",
+    "categories": {
+      "all": "All",
+      "general": "General",
+      "workflow": "Workflow",
+      "pricing": "Pricing",
+      "technical": "Technical",
+      "support": "Support"
+    },
+    "questions": {
+      "general": {
+        "services": {
+          "question": "What services does Agadir Agency offer?",
+          "answer": "We offer comprehensive digital services including web development, mobile app development, digital marketing, SEO optimization, UI/UX design, and ongoing maintenance and support. All our services are tailored to the Moroccan market."
+        },
+        "location": {
+          "question": "Where are you located?",
+          "answer": "We are based in Agadir, Morocco, but we serve clients throughout Morocco and internationally. We offer both in-person meetings in Agadir and remote consultations via video call."
+        },
+        "industries": {
+          "question": "What industries do you serve?",
+          "answer": "We work with businesses across various industries including e-commerce, tourism, hospitality, technology, healthcare, education, and more. Our solutions are customized to meet the specific needs of each industry."
+        }
+      },
+      "workflow": {
+        "process": {
+          "question": "What is your development process?",
+          "answer": "Our process includes 5 phases: Discovery (understanding your needs), Design (creating mockups and prototypes), Development (building the solution), Testing (quality assurance), and Launch (deployment and training). We maintain clear communication throughout."
+        },
+        "timeline": {
+          "question": "How long does a typical project take?",
+          "answer": "Project timelines vary based on complexity. A simple website takes 4-6 weeks, while complex e-commerce platforms or custom applications can take 12-16 weeks. We provide detailed timelines during our initial consultation."
+        },
+        "revisions": {
+          "question": "How do you handle revisions?",
+          "answer": "We include 2 rounds of revisions in all our packages. Additional revisions can be requested and are billed hourly. We work closely with you to ensure the final product meets your expectations."
+        }
+      },
+      "pricing": {
+        "calculation": {
+          "question": "How do you calculate project costs?",
+          "answer": "Costs are based on project complexity, features required, timeline, and team size. We provide transparent pricing with detailed breakdowns. Use our Project Estimator for an instant quote, or contact us for a custom proposal."
+        },
+        "methods": {
+          "question": "What payment methods do you accept?",
+          "answer": "We accept bank transfers, credit cards, PayPal, and local Moroccan payment methods. For larger projects, we offer milestone-based payment plans (typically 30% upfront, 40% mid-project, 30% on completion)."
+        },
+        "plans": {
+          "question": "Do you offer payment plans?",
+          "answer": "Yes! We offer flexible payment plans for projects over MAD 50,000. Payments can be split into 2-4 installments based on project milestones. Contact us to discuss a payment schedule that works for you."
+        }
+      },
+      "technical": {
+        "technologies": {
+          "question": "What technologies do you use?",
+          "answer": "We use modern, industry-standard technologies including Next.js, React, Node.js, TypeScript, Tailwind CSS, PostgreSQL, MongoDB, and more. We choose the best tech stack for each project's specific requirements."
+        },
+        "hosting": {
+          "question": "Do you provide hosting services?",
+          "answer": "Yes, we offer managed hosting solutions on platforms like Vercel, AWS, and DigitalOcean. We can also help you set up hosting with your preferred provider. Hosting costs are separate from development fees."
+        },
+        "maintenance": {
+          "question": "Do you offer maintenance and support?",
+          "answer": "Absolutely! We offer ongoing maintenance packages including security updates, bug fixes, content updates, and technical support. Packages start at MAD 2,000/month depending on your needs."
+        }
+      },
+      "support": {
+        "contact": {
+          "question": "How can I contact you?",
+          "answer": "You can reach us via our contact form, email (contact@agadir-agency.com), phone (+212-6XX-XXX-XXX), or visit our office in Agadir. We typically respond within 24 hours on business days."
+        },
+        "hours": {
+          "question": "What are your working hours?",
+          "answer": "Our office hours are Monday-Friday, 9:00 AM - 6:00 PM (GMT+1). For urgent issues, we offer 24/7 emergency support for clients on our premium maintenance plans."
+        },
+        "postLaunch": {
+          "question": "What support do you provide after launch?",
+          "answer": "We provide 30 days of free post-launch support including bug fixes and minor adjustments. After that, you can choose from our maintenance packages or request support on an hourly basis."
+        }
+      }
+    }
+  },
+  "servicesPage": {
+    "heroTag": "Our Expertise",
+    "heroTitle": "Comprehensive Digital Solutions",
+    "heroDescription": "End-to-end digital services tailored for Moroccan businesses",
+    "ctaPrimary": "Get Started",
+    "ctaSecondary": "View All Services",
+    "stat1": "Satisfied Clients",
+    "stat2": "Project Success Rate",
+    "stat3": "Average Rating",
+    "searchPlaceholder": "Search services...",
+    "backToServices": "Back to Services",
+    "categoriesTitle": "Service Categories",
+    "weeks": "weeks",
+    "projects": "projects",
+    "searching": "Searching...",
+    "noResultsTitle": "No services found",
+    "noResultsDescription": "Try different keywords or clear your filters",
+    "clearFilters": "Clear Filters",
+    "learnMore": "Learn More",
+    "web-development": "Web Development",
+    "digital-marketing": "Digital Marketing",
+    "project-management": "Project Management",
+    "data-analytics": "Data Analytics",
+    "ai-solutions": "AI Solutions",
+    "serviceOverview": "Overview",
+    "caseStudies": "Case Studies",
+    "pricingPlans": "Pricing",
+    "clientRating": "Client Rating",
+    "deliveryTime": "Delivery Time",
+    "completedProjects": "Completed Projects",
+    "serviceFeatures": "Key Features",
+    "featuresDescription": "Our comprehensive approach ensures we deliver solutions that meet your specific business needs",
+    "technologiesWeUse": "Modern Tech Stack",
+    "techStackTitle": "Technologies We Master",
+    "projectTimeline": "Our Process",
+    "deliveryProcess": "Project Delivery Timeline",
+    "timelineDescription": "Typical delivery time varies based on project complexity and requirements",
+    "transparentPricing": "Clear & Transparent",
+    "pricingPlansTitle": "Flexible Pricing Plans",
+    "pricingDescription": "Choose the plan that best fits your business needs and budget",
+    "perProject": "/ project",
+    "mostPopular": "Most Popular",
+    "getStarted": "Get Started",
+    "recommendedForMostBusinesses": "Recommended for most businesses",
+    "finalCTATag": "Ready to Transform Your Business?",
+    "finalCTATitle": "Start Your Project Today",
+    "finalCTADescription": "Get a free consultation and detailed quote tailored to your specific business needs",
+    "scheduleFreeConsultation": "Schedule Free Consultation",
+    "getCustomQuote": "Get Custom Quote",
+    "guarantee": "100% satisfaction guarantee or your money back",
+    "ctaTag": "Let's Work Together",
+    "ctaTitle": "Ready to Start Your Digital Transformation?",
+    "ctaDescription": "Contact us today for a free consultation",
+    "ctaButtonPrimary": "Get Started Now",
+    "ctaButtonSecondary": "Contact Us",
+    "quoteForm": {
+      "title": "Request a Quote",
+      "description": "Tell us about your project and we'll get back to you with a personalized proposal.",
+      "fields": {
+        "name": {
+          "label": "Full Name",
+          "placeholder": "John Doe",
+          "error": "Name must be at least 2 characters."
+        },
+        "email": {
+          "label": "Work Email",
+          "placeholder": "john@company.com",
+          "error": "Invalid email address."
+        },
+        "phone": {
+          "label": "Phone",
+          "placeholder": "+212 6...",
+          "error": "Phone number must be at least 10 digits."
+        },
+        "service": {
+          "label": "Service of Interest",
+          "placeholder": "Select a service",
+          "error": "Please select a service."
+        },
+        "message": {
+          "label": "Project Details",
+          "placeholder": "Describe your goals, timeline, and requirements...",
+          "error": "Message must be at least 10 characters."
+        }
+      },
+      "submit": "Submit Request",
+      "success": "Quote request sent successfully! We'll allow 24-48 hours for response.",
+      "trigger": "Request a Quote"
+    },
+    "bookingCalendar": {
+      "title": "Book a Consultation",
+      "description": "Choose a date and time for your free consultation.",
+      "availableTimes": "Available Times:",
+      "confirm": "Confirm Booking",
+      "trigger": "Schedule Call",
+      "error": "Please select a date and time.",
+      "success": "Consultation booked for {date} at {time}."
+    }
+  },
+  "Contact": {
+    "pageTitle": "Contact Us",
+    "pageDescription": "Get in touch with our team in Agadir, Morocco. We're here to help you with your digital transformation and web development projects.",
+    "backToHome": "Back to Home",
+    "heroTag": "Let's Connect",
+    "heroTitle": "Ready to Transform Your Digital Presence?",
+    "heroDescription": "Whether you have a project in mind or just want to say hello, our team is ready to help you achieve your digital goals.",
+    "heroLocation": "Location",
+    "heroHours": "Business Hours",
+    "heroHoursValue": "Mon-Fri: 9AM-6PM (GMT+1)",
+    "heroRating": "Client Rating",
+    "contactFormTitle": "Send Us a Message",
+    "contactFormDescription": "Fill out the form below and we'll get back to you within 24 hours. All fields are required unless marked as optional.",
+    "minCharacters": "Minimum {count} characters required",
+    "selectProjectType": "Select project type...",
+    "selectBudgetRange": "Select budget range...",
+    "newsletterDescription": "We'll send you monthly updates with digital tips, case studies, and industry insights.",
+    "successTitle": "Message Sent Successfully!",
+    "errorTitle": "Error Sending Message",
+    "formSuccessMessage": "Thank you for your message! We've received your inquiry and will respond within 24 hours to the email address you provided.",
+    "formErrorMessage": "We encountered an error while sending your message. Please try again later or contact us directly via phone or email.",
+    "formErrorHelp": "Please check all required fields and ensure your phone number is in the correct format (+212XXXXXXXXX).",
+    "sendingMessage": "Sending your message...",
+    "sendMessage": "Send Message",
+    "resetForm": "Reset Form",
+    "responseTimeForm": "24h response time",
+    "responseRate": "98% response rate",
+    "yourLocationDetected": "Your location detected",
+    "locationNotDetected": "Location not available",
+    "locationServiceNotAvailable": "Location services are not available in your browser.",
+    "locationPermissionDenied": "Location permission was denied. Please enable location services to get directions.",
+    "locationPermissionRequired": "Location permission is required to get directions. Please enable it in your browser settings.",
+    "gettingLocation": "Getting your location...",
+    "getDirections": "Get Directions",
+    "enableLocation": "Enable Location Services",
+    "locationUsageNotice": "We only use your location temporarily to provide directions and will not store or share this information.",
+    "ourOfficesTitle": "Our Global Presence",
+    "ourOfficesDescription": "We have offices strategically located across Morocco to serve you better. Visit us or contact the nearest location.",
+    "phone": "Phone",
+    "email": "Email",
+    "officeHours": "Office Hours",
+    "servicesOffered": "Services Offered",
+    "previousOffice": "Previous Office",
+    "nextOffice": "Next Office",
+    "officeLocationMap": "Office Location Map",
+    "callOffice": "Call Office",
+    "emailOffice": "Email Office",
+    "openInMaps": "Open in Maps",
+    "shareLocation": "Share Location",
+    "locationCopied": "Location URL copied to clipboard!",
+    "meetTheTeamTitle": "Meet Our Experts",
+    "meetTheTeamDescription": "Our team of specialists is ready to help you with your digital projects. Click on any team member to contact them directly.",
+    "selected": "Selected",
+    "clickToView": "Click to view",
+    "expertiseAreas": "Expertise Areas",
+    "emailDirect": "Email Directly",
+    "callDirect": "Call Directly",
+    "responseTime": "Response Time",
+    "responseTimeDirect": "Usually within 2 hours during business hours",
+    "languages": "Languages",
+    "directBookingTitle": "Direct Booking",
+    "directBookingDescription": "Schedule a direct consultation with our team members for personalized project discussions.",
+    "scheduleVideoCall": "Schedule Video Call",
+    "startChat": "Start Chat",
+    "bookingAvailabilityNote": "Availability subject to team member schedule. We'll confirm your booking within 1 hour.",
+    "bookingComingSoon": "Direct booking feature coming soon!",
+    "chatComingSoon": "Chat feature coming soon!",
+    "responseTimesTitle": "Response Times",
+    "moroccoTime": "Morocco Time (GMT+1)",
+    "businessHoursActive": "Business Hours Active",
+    "outsideBusinessHours": "Outside Business Hours",
+    "formResponses": "Form Submissions",
+    "emailResponses": "Email Responses",
+    "phoneResponses": "Phone Calls",
+    "fastResponse": "Fast Response",
+    "nextBusinessHours": "Next available: {time}",
+    "responseGuaranteeTitle": "Our Response Guarantee",
+    "responseGuaranteeDescription": "We guarantee to respond to all inquiries within 24 hours, or your next project consultation is free.",
+    "responseGuaranteeNote": "100% satisfaction guarantee on response times",
+    "contactMethodsTitle": "Contact Methods",
+    "contactMethodsDescription": "Reach out to us through your preferred channel. We are available via phone, email, video call, and live chat.",
+    "phoneTitle": "Phone Support",
+    "phoneDescription": "Direct line to our Agadir headquarters",
+    "emailTitle": "Email Support",
+    "emailDescription": "General inquiries and project discussions",
+    "videoCallTitle": "Video Calls",
+    "calendlyBooking": "Calendly Booking",
+    "videoCallDescription": "Schedule a consultation with our team",
+    "liveChatTitle": "Live Chat",
+    "availableNow": "Available Now",
+    "liveChatDescription": "Instant messaging with our support team",
+    "contactNow": "Contact Now",
+    "followUsTitle": "Follow Us",
+    "socialMediaDescription": "Stay updated with our latest projects, insights, and company news",
+    "emergencyContactTitle": "Emergency Support",
+    "emergencyContactDescription": "For urgent project issues or technical emergencies outside business hours",
+    "emergencyContactButton": "Emergency Line",
+    "chatWidgetTitle": "Chat with Us",
+    "chatOnline": "Online Now",
+    "chatOffline": "Away",
+    "chatMinimize": "Minimize Chat",
+    "chatGreeting": "Hello! How can I help you today?",
+    "chatHelpQuestion": "What would you like to know about our services?",
+    "chatGenericResponse": "Thank you for your message! I'm here to help you with any questions about our digital services. For detailed project discussions, I'd be happy to connect you with our team members directly.",
+    "chatPricingResponse": "Our pricing varies depending on the project scope and complexity. We offer custom quotes based on your specific needs. Would you like me to connect you with our sales team for a detailed consultation?",
+    "chatGreetingsResponse": "Hello! Welcome to Agadir Agency. I'm here to help you with any questions about our digital services and solutions. How can I assist you today?",
+    "chatProjectResponse": "We specialize in custom web development, digital marketing, and project management for Moroccan businesses. To discuss your specific project needs, I'd be happy to schedule a consultation with our project managers.",
+    "chatBusinessHoursResponse": "Great news! We're currently open and available to help you. Our business hours are Monday to Friday, 9 AM to 6 PM Morocco time (GMT+1). How can I assist you with your project?",
+    "chatOutsideHoursResponse": "I see you're reaching out outside our business hours. We're available Monday to Friday, 9 AM to 6 PM Morocco time (GMT+1). Leave us a message, and we'll get back to you as soon as we open!",
+    "chatOutsideHoursNotice": "We are currently offline. Please leave a message.",
+    "chatThanksResponse": "You're very welcome! We're excited to help you with your digital transformation. Is there anything else I can assist you with today?",
+    "chatErrorMessage": "I apologize, but I'm experiencing technical difficulties. Please try again in a moment or contact us directly via phone or email.",
+    "chatInputPlaceholder": "Type your message here...",
+    "chatResponseTimeNotice": "We typically respond within 24 hours during business days",
+    "chatCollapsedTitle": "Chat with our team",
+    "chatCollapsedDescription": "Click to expand and start chatting",
+    "ctaTitle": "Ready to Start Your Project?",
+    "ctaDescription": "Contact us today for a free consultation and let's discuss how we can help your business grow with our digital solutions.",
+    "ctaPrimaryButton": "Get Started Now",
+    "ctaSecondaryButton": "Chat with Us",
+    "guarantee": "100% satisfaction guarantee or your money back",
+    "teamTitle": "Meet Our Experts",
+    "teamDescription": "Our dedicated team of professionals is ready to help you with your digital projects.",
+    "locationsTitle": "Our Locations",
+    "locationsDescription": "We have offices strategically located to serve you better. Visit us or contact the nearest location."
+  }
+}

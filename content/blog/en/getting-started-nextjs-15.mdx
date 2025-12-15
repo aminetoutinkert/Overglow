@@ -1,0 +1,120 @@
+---
+title: "Getting Started with Next.js 15"
+description: "A comprehensive guide to building modern web applications with Next.js 15, the latest version of the popular React framework"
+date: "2025-01-10"
+author: "Agadir Agency Team"
+tags: ["next.js", "react", "tutorial", "web-development"]
+image: "/team.png"
+---
+
+# Getting Started with Next.js 15
+
+Next.js 15 brings powerful new features that make building modern web applications faster and more efficient than ever. This guide will help you get started.
+
+## Why Next.js?
+
+Next.js is the React framework trusted by companies worldwide for production-grade applications.
+
+### Key Benefits:
+
+- **Server-Side Rendering (SSR)** for better SEO
+- **Static Site Generation (SSG)** for blazing-fast performance
+- **API Routes** for backend functionality
+- **Image Optimization** built-in
+- **TypeScript Support** out of the box
+
+## Installation
+
+Getting started is simple:
+
+```bash
+npx create-next-app@latest my-app
+cd my-app
+npm run dev
+```
+
+## App Router
+
+Next.js 15 uses the App Router, which provides:
+
+- File-based routing
+- Layouts and templates
+- Server and client components
+- Streaming and suspense
+
+### Example Route Structure:
+
+```
+app/
+  layout.tsx       # Root layout
+  page.tsx         # Home page
+  about/
+    page.tsx       # About page
+  blog/
+    page.tsx       # Blog list
+    [slug]/
+      page.tsx     # Blog post
+```
+
+## Server Components
+
+By default, all components in the App Router are Server Components:
+
+```tsx
+// app/page.tsx
+export default function HomePage() {
+  return (
+    <main>
+      <h1>Welcome to Next.js 15</h1>
+    </main>
+  );
+}
+```
+
+## Client Components
+
+Use the `'use client'` directive for interactive components:
+
+```tsx
+"use client";
+
+import { useState } from "react";
+
+export default function Counter() {
+  const [count, setCount] = useState(0);
+
+  return <button onClick={() => setCount(count + 1)}>Count: {count}</button>;
+}
+```
+
+## Data Fetching
+
+Next.js 15 makes data fetching simple:
+
+```tsx
+async function getData() {
+  const res = await fetch("https://api.example.com/data");
+  return res.json();
+}
+
+export default async function Page() {
+  const data = await getData();
+
+  return <div>{data.title}</div>;
+}
+```
+
+## Deployment
+
+Deploy to Vercel with zero configuration:
+
+```bash
+npm install -g vercel
+vercel
+```
+
+## Conclusion
+
+Next.js 15 is the perfect framework for building modern, performant web applications. Whether you're building a simple blog or a complex e-commerce platform, Next.js has you covered.
+
+**Need help with your Next.js project?** [Get in touch](/contact) with our team!

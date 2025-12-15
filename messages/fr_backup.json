@@ -1,0 +1,231 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "portfolio": "Portfolio",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "We Build Digital Solutions",
+    "titleAccent": "That Scale",
+    "subtitle": "From custom web development to strategic marketing. We help Moroccan businesses transform their digital presence.",
+    "cta": "Get Started",
+    "ctaSecondary": "Our Services",
+    "location": "Agadir, Morocco",
+    "stats": {
+      "projects": "Projects",
+      "clients": "Clients",
+      "years": "Years",
+      "satisfaction": "Satisfaction"
+    }
+  },
+  "services": {
+    "title": "Our",
+    "titleAccent": "Services",
+    "subtitle": "We provide end-to-end digital solutions tailored to Moroccan businesses, from initial strategy to ongoing optimization.",
+    "items": {
+      "webDev": {
+        "title": "Web Development",
+        "description": "Custom web applications built with React, Next.js, and modern frameworks for optimal performance and scalability."
+      },
+      "marketing": {
+        "title": "Digital Marketing",
+        "description": "Comprehensive SEO, social media management, and targeted advertising campaigns to grow your online presence."
+      },
+      "projectManagement": {
+        "title": "Project Management",
+        "description": "Agile workflow management with transparent communication and regular progress updates to ensure project success."
+      },
+      "mobile": {
+        "title": "Mobile Solutions",
+        "description": "Responsive mobile-first websites and progressive web apps that work seamlessly across all devices."
+      },
+      "performance": {
+        "title": "Performance Optimization",
+        "description": "Speed optimization, accessibility improvements, and technical SEO to enhance user experience and search rankings."
+      },
+      "ecommerce": {
+        "title": "E-commerce Solutions",
+        "description": "Custom online stores with payment integration, inventory management, and conversion rate optimization."
+      }
+    }
+  },
+  "contact": {
+    "title": "Get in",
+    "titleAccent": "Touch",
+    "subtitle": "Ready to transform your digital presence? Contact us today for a free consultation and let's discuss how we can help your business grow.",
+    "formTitle": "Send us a message",
+    "form": {
+      "name": "Name",
+      "namePlaceholder": "Your name",
+      "email": "Email",
+      "emailPlaceholder": "your@email.com",
+      "phone": "Phone (Moroccan Number)",
+      "phonePlaceholder": "+212XXXXXXXXX",
+      "phoneHelp": "Format: +212 followed by 9 digits (e.g., +212612345678)",
+      "message": "Message",
+      "messagePlaceholder": "Tell us about your project...",
+      "submit": "Send Message",
+      "sending": "Sending message...",
+      "successTitle": "Message sent successfully!",
+      "successDescription": "We will contact you within 24 hours.",
+      "errorTitle": "Failed to send message",
+      "errorDescription": "Please try again later or contact us directly."
+    },
+    "info": {
+      "office": "Our Office",
+      "officeLocation": "Agadir, Morocco",
+      "phone": "Phone",
+      "phoneNumber": "+212 6XX XXX XXX",
+      "email": "Email",
+      "emailAddress": "hello@agadir-agency.com"
+    }
+  },
+  "footer": {
+    "tagline": "Professional web development, digital marketing, and project management services in Agadir, Morocco.",
+    "quickLinks": "Quick Links",
+    "contactInfo": "Contact Information",
+    "followUs": "Follow Us",
+    "rights": "All rights reserved.",
+    "location": "Agadir, Morocco",
+    "phone": "+212 6XX XXX XXX",
+    "email": "hello@agadir-agency.com",
+    "links": {
+      "home": "Home",
+      "services": "Services",
+      "portfolio": "Portfolio",
+      "contact": "Contact"
+    }
+  },
+  "portfolio": {
+    "title": "Our",
+    "titleAccent": "Work",
+    "subtitle": "Real-world solutions that delivered measurable results for Agadir businesses",
+    "projects": {
+      "ecommerce": {
+        "title": "E-commerce Platform",
+        "client": "Moroccan Handicrafts",
+        "description": "Full-stack e-commerce solution with payment integration",
+        "result1": "+300% sales",
+        "result2": "40% faster checkout"
+      },
+      "tourism": {
+        "title": "Tourism Website",
+        "client": "Agadir Tours & Travel",
+        "description": "Modern booking platform with real-time availability",
+        "result1": "+250% bookings",
+        "result2": "5-star reviews"
+      },
+      "restaurant": {
+        "title": "Restaurant Management",
+        "client": "Seafood Restaurant Chain",
+        "description": "Online ordering and table reservation system",
+        "result1": "+180% orders",
+        "result2": "Reduced wait times"
+      }
+    }
+  },
+  "testimonials": {
+    "title": "Client",
+    "titleAccent": "Success Stories",
+    "subtitle": "Hear what our clients have to say about working with us",
+    "watchVideo": "Watch testimonial",
+    "videoPlaceholder": "Video testimonial would play here",
+    "videoNote": "In production, this would show actual client video testimonials",
+    "items": {
+      "client1": {
+        "name": "Ahmed Benali",
+        "company": "Agadir Seafood Export",
+        "text": "The team delivered our e-commerce platform 2 weeks ahead of schedule. Our online sales increased by 200% in the first month."
+      },
+      "client2": {
+        "name": "Fatima El Amrani",
+        "company": "Moroccan Argan Oil Co.",
+        "text": "Outstanding service! They transformed our outdated website into a modern, mobile-friendly platform that tripled our customer engagement."
+      },
+      "client3": {
+        "name": "Youssef Idrissi",
+        "company": "Agadir Tourism Board",
+        "text": "Professional, responsive, and creative. They understood our vision and delivered beyond our expectations. Highly recommended!"
+      }
+    }
+  },
+  "techStack": {
+    "title": "Our",
+    "titleAccent": "Technology Stack",
+    "subtitle": "We leverage cutting-edge technologies to build scalable, high-performance solutions",
+    "categories": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "devops": "DevOps"
+    },
+    "frontend": {
+      "nextjs": "App Router, Server Components",
+      "react": "Concurrent Mode, Actions",
+      "typescript": "Type safety and developer experience",
+      "tailwind": "Utility-first styling",
+      "framer": "Smooth animations and interactions"
+    },
+    "backend": {
+      "nodejs": "JavaScript runtime",
+      "express": "Web framework",
+      "mongodb": "NoSQL database",
+      "postgresql": "Relational database",
+      "jwt": "Authentication"
+    },
+    "devops": {
+      "vercel": "Deployment platform",
+      "github": "Version control",
+      "docker": "Containerization",
+      "aws": "Cloud services",
+      "cicd": "Automated workflows"
+    }
+  },
+  "pricing": {
+    "title": "Project",
+    "titleAccent": "Estimator",
+    "subtitle": "Get a real-time estimate for your project based on your requirements",
+    "features": {
+      "pages": {
+        "name": "Website Pages"
+      },
+      "features": {
+        "name": "Custom Features"
+      },
+      "seo": {
+        "name": "SEO Optimization"
+      },
+      "content": {
+        "name": "Content Creation"
+      }
+    },
+    "hosting": {
+      "name": "Hosting & Domain ($100/month)",
+      "description": "Reliable hosting with SSL certificate"
+    },
+    "support": {
+      "name": "Ongoing Support ($150/month)",
+      "description": "24/7 technical support and updates"
+    },
+    "perUnit": "per unit",
+    "monthly": "monthly",
+    "summary": "Price Summary",
+    "total": "Estimated Total",
+    "note": "One-time development cost + monthly recurring fees",
+    "cta": "Get Detailed Quote"
+  },
+  "analyticsCTA": {
+    "title": "Ready to Transform Your",
+    "titleAccent": "Digital Presence?",
+    "subtitle": "Join hundreds of successful Moroccan businesses that have scaled their operations with our data-driven approach. Let's build something extraordinary together.",
+    "cta": "Schedule Free Consultation",
+    "guarantee": "No hidden fees • 100% transparent pricing • 30-day satisfaction guarantee",
+    "stats": {
+      "clients": "Happy Clients",
+      "roi": "Avg. ROI Increase",
+      "success": "Project Success Rate",
+      "response": "Avg. Response Time"
+    }
+  }
+}
